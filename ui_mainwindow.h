@@ -1,5 +1,4 @@
 // Şerife Nazlı Ünay
-// odev
 
 #ifndef UI_MAINWINDOW_H
 #define UI_MAINWINDOW_H
