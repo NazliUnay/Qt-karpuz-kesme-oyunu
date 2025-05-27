@@ -1,5 +1,4 @@
 // Şerife Nazlı Ünay
-// odev
 
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
